@@ -61,3 +61,4 @@ Android用の連打・スワイプ自動化アプリです。アクセシビリ�
 - `AutoClickService.kt` — ジェスチャ実行用のアクセシビリティサービス
 - `Engine.kt` — ジェスチャ列の生成と繰り返し実行
 - `ClickConfig.kt` — 設定とタップ位置の保存
+## ライセンスMIT License。詳細は [LICENSE](LICENSE) を参照してください。
